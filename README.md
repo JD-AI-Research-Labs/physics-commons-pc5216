@@ -18,6 +18,11 @@ for every real interval $I$. In particular $c'N/B\le\operatorname{Var}S\le C' NB
 
 * [Exponential tilt](tilt.md). Holding one site transparent relates the exponential covariance with its final bit to a return reward in the trace network. We control the latter by solving an inequality for the response to an addition under the count tilt. The trace of the square of the walk Green matrix controls the sum.
 * [Width bound](score.md). The response to fresh sleep decisions captures a constant fraction of the volume. A level-crossing inequality retains that response after clipping the count to a high-probability interval.
+* [Limiting variance per site](finite-size.md). The error in the mean at one site is bounded by the difference of the two Green diagonals there. Together with a smooth partition of the region near the cuts this gives a comparison with independent counts. For some $c>0$ and $0<\nu<\infty$ depending only on the dimension and sleep rate, whenever $d\ge5$,
+$$
+  L^{-d}\operatorname{Var} S=\nu+O(L^{-c}),\qquad
+  L^{-d/2}(S-\mathbb E S)\ \Longrightarrow\ \mathcal N(0,\nu).
+$$
 * [Normal approximation](clt.md). Filling a neighborhood makes the response to an insertion harmonic there. This localizes an integration-by-parts identity. For every fixed $d\ge5$ and fixed $0<\lambda<\infty$ we obtain
 $$
      (S-\mathbb E S)/\sqrt{\operatorname{Var} S}\ \Longrightarrow\ \mathcal N(0,1).
@@ -32,7 +37,7 @@ In contrast, we must have $b_L=o(\sqrt{NB})$. Otherwise pass to a further subseq
 
 The consequences depend on the dimension.
 
-* **$d\ge5$:** no such normalization exists. Moreover $(S-\mathbb E S)/\sqrt N$ is tight with only nondegenerate subsequential limits. Every limit has a Gaussian upper bound on both tails, by using the exponential estimate at each fixed multiple of $1/\sqrt N$ and optimizing in that multiple. The normal approximation identifies all these limits as normal. We do not assume convergence of $\operatorname{Var} S/N$.
+* **$d\ge5$:** no such normalization exists. Moreover $(S-\mathbb E S)/\sqrt N$ is tight with only nondegenerate subsequential limits. Every limit has a Gaussian upper bound on both tails, by using the exponential estimate at each fixed multiple of $1/\sqrt N$ and optimizing in that multiple. The independent-box comparison proves convergence to a single nondegenerate normal law and gives a power rate for the variance per site. The separate response proof works even before identifying the limiting variance.
 * **$d=4$:** any Gumbel normalization would require
 $$
           b_L\ge c' L^2/\sqrt{\log(2L)},\qquad

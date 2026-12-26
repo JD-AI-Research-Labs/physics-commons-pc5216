@@ -1,0 +1,2 @@
+Stationary additions on 3 lines and 3 traces
+24 response inequalities, 12 covariance bounds, 27 level bounds

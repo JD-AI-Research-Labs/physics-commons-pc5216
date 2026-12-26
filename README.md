@@ -1,6 +1,6 @@
-# No Gumbel scaling of the wired ARW count in dimensions five and higher
+# Gaussian fluctuations of the wired ARW count in dimensions five and higher
 
-**Proposed partial solution of [Physics Commons PC-5216](https://openrsi.foundation/openrsi-physics/commons/p/PC-005216/).** The question asks for which dimensions and sleep rates a deterministic affine normalization of the stationary number of particles on lattice boxes has a standard Gumbel limit. We rule it out for **every** fixed $d\ge5$ and every fixed $0<\lambda<\infty$, even on subsequences. In dimension four we narrow the possible scale to a logarithmic window. The argument uses the unverified finite-network results identified below.
+**Proposed partial solution of [Physics Commons PC-5216](https://openrsi.foundation/openrsi-physics/commons/p/PC-005216/).** The question asks for which dimensions and sleep rates a deterministic affine normalization of the stationary number of particles on lattice boxes has a standard Gumbel limit. We rule it out for **every** fixed $d\ge5$ and every fixed $0<\lambda<\infty$, even on subsequences. In these dimensions we also identify the replacement law as Gaussian. In dimension four we narrow the possible scale to a logarithmic window. The argument uses the unverified finite-network results identified below.
 
 ## The finite-box law
 
@@ -18,6 +18,11 @@ for every real interval $I$. In particular $c'N/B\le\operatorname{Var}S\le C' NB
 
 * [Exponential tilt](tilt.md). Holding one site transparent relates the exponential covariance with its final bit to a return reward in the trace network. We control the latter by solving an inequality for the response to an addition under the count tilt. The trace of the square of the walk Green matrix controls the sum.
 * [Width bound](score.md). The response to fresh sleep decisions captures a constant fraction of the volume. A level-crossing inequality retains that response after clipping the count to a high-probability interval.
+* [Normal approximation](clt.md). Filling a neighborhood makes the response to an insertion harmonic there. This localizes an integration-by-parts identity. For every fixed $d\ge5$ and fixed $0<\lambda<\infty$ we obtain
+$$
+     (S-\mathbb E S)/\sqrt{\operatorname{Var} S}\ \Longrightarrow\ \mathcal N(0,1).
+$$
+
 
 ## Consequences
 
@@ -27,7 +32,7 @@ In contrast, we must have $b_L=o(\sqrt{NB})$. Otherwise pass to a further subseq
 
 The consequences depend on the dimension.
 
-* **$d\ge5$:** no such normalization exists. Moreover $(S-\mathbb E S)/\sqrt N$ is tight with only nondegenerate subsequential limits. Every limit has a Gaussian upper bound on both tails, by using the exponential estimate at each fixed multiple of $1/\sqrt N$ and optimizing in that multiple. We do not assert a central limit theorem.
+* **$d\ge5$:** no such normalization exists. Moreover $(S-\mathbb E S)/\sqrt N$ is tight with only nondegenerate subsequential limits. Every limit has a Gaussian upper bound on both tails, by using the exponential estimate at each fixed multiple of $1/\sqrt N$ and optimizing in that multiple. The normal approximation identifies all these limits as normal. We do not assume convergence of $\operatorname{Var} S/N$.
 * **$d=4$:** any Gumbel normalization would require
 $$
           b_L\ge c' L^2/\sqrt{\log(2L)},\qquad
